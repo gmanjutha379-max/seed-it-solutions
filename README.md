@@ -21,8 +21,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-18 | [Q0.5 - Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) | Level 1 | Math | `Beginner` | python, python3 | [View](./Problems/Level-1/Math/Q0.5-read-and-print-integer) |
 | 2026-12-18 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | python, python3 | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
+| 2026-12-18 | [Q0.5 - Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) | Level 1 | Math | `Beginner` | python, python3 | [View](./Problems/Level-1/Math/Q0.5-read-and-print-integer) |
 | 2026-12-18 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) |
 | 2026-12-18 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) |
 | 2026-12-18 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.14-ascii-code-to-character) |

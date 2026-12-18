@@ -11,15 +11,4 @@ Language: python3
 Test Cases: 30 / 30 Passed (100%)
 """
 
-import sys, json, math, collections, itertools, heapq, bisect, functools
-from functools import reduce
-from typing import *
-
-import sys
-
-def main():
-    print("%%")
-    pass
-
-if __name__ == '__main__':
-    main()
+print("%%")
