@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T08:59:57.487Z",
+  "lastSynced": "2026-12-18T09:07:00.332Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -64,15 +64,22 @@
     "Q0.5": {
       "questionId": "Q0.5",
       "title": "Read and Print Integer",
-      "level": 1,
+      "slug": "basic-level-0-datatypes-5",
       "category": "Math",
       "difficulty": "Beginner",
-      "language": "python",
-      "languages": [
-        "python"
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
       ],
+      "isCourseProblem": false,
       "folderPath": "Problems/Level-1/Math/Q0.5-read-and-print-integer",
-      "lastSolvedAt": "2026-12-16T10:18:51.319Z"
+      "languages": [
+        "python",
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T09:07:00.332Z"
     },
     "Q0.7": {
       "questionId": "Q0.7",
