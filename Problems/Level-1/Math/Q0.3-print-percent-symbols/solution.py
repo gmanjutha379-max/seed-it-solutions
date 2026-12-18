@@ -3,9 +3,12 @@ Problem: Q0.3 - Print Percent Symbols
 Category: Math
 Difficulty: Beginner
 Level: Level 1
-Platform: SEED-IT Platform (https://seedit.site)
-Date Solved: 2026-12-16
-Language: python
+Track: CCD
+Tags: .c, programming
+Platform: SEED-IT Platform (https://seed-it.com)
+Date Solved: 2026-12-18
+Language: python3
+Test Cases: 30 / 30 Passed (100%)
 """
 
 import sys, json, math, collections, itertools, heapq, bisect, functools
@@ -15,7 +18,7 @@ from typing import *
 import sys
 
 def main():
-    print("%%",end="")
+    print("%%")
     pass
 
 if __name__ == '__main__':
