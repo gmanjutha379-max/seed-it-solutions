@@ -4,7 +4,7 @@ Category: General
 Difficulty: Easy
 Level: Level 1
 Platform: SEED-IT Platform (https://seedit.site)
-Date Solved: 2026-12-16
+Date Solved: 2026-12-18
 Language: python
 """
 
@@ -15,8 +15,8 @@ from typing import *
 import sys
 
 def main():
-    ascii_val=int(input())
-    print(chr(ascii_val))
+    n=int(input())
+    print(chr(n))
     pass
 
 if __name__ == '__main__':
