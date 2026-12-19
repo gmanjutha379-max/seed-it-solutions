@@ -230,8 +230,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.12-product-of-two-integers",
       "lastSolvedAt": "2026-12-19T01:08:09.497Z"
+    },
+    "Q0.13": {
+      "questionId": "Q0.13",
+      "title": "Area of a Circle",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.13-area-of-a-circle",
+      "lastSolvedAt": "2026-12-19T01:15:17.324Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T01:08:09.497Z"
+  "lastSynced": "2026-12-19T01:15:17.324Z"
 }
