@@ -243,8 +243,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.13-area-of-a-circle",
       "lastSolvedAt": "2026-12-19T01:15:17.324Z"
+    },
+    "Q0.15": {
+      "questionId": "Q0.15",
+      "title": "Float to Integer Truncation",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
+      "lastSolvedAt": "2026-12-19T01:17:38.118Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T01:16:18.409Z"
+  "lastSynced": "2026-12-19T01:17:38.119Z"
 }
