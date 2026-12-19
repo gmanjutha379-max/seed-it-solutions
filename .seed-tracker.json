@@ -217,8 +217,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
       "lastSolvedAt": "2026-12-19T00:47:34.696Z"
+    },
+    "Q0.12": {
+      "questionId": "Q0.12",
+      "title": "Product of Two Integers",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.12-product-of-two-integers",
+      "lastSolvedAt": "2026-12-19T01:08:09.497Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T01:06:56.802Z"
+  "lastSynced": "2026-12-19T01:08:09.497Z"
 }
