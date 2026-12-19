@@ -8,20 +8,20 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ### Languages Breakdown
 
-- **PYTHON**: 11 solutions
-- **CODE**: 4 solutions
+- **PYTHON**: 12 solutions
+- **CODE**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-19 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-19 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
 | 2026-12-19 | [Q0.5 - Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.5-read-and-print-integer) |
 | 2026-12-19 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 | 2026-12-18 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) |
 | 2026-12-18 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) |
 | 2026-12-18 | [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.29-sort-three-integers) |
-| 2026-12-18 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-18 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 | 2026-12-18 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
 | 2026-12-18 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
@@ -44,7 +44,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.7 — Print Float with 3 Decimals](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) `Easy` · python
 - [Q0.8 — Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) `Beginner` · python
 - [Q0.9 — Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) `Beginner` · code
-- [Q0.11 — Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) `Beginner` · code
+- [Q0.11 — Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) `Beginner` · python
 - [Q0.14 — ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) `Easy` · python
 - [Q0.20 — Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) `Easy` · python
 - [Q0.23 — Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) `Easy` · python
