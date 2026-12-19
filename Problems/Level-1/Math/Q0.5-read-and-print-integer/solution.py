@@ -8,5 +8,5 @@ Date Solved: 2026-12-19
 Language: python
 """
 
-a=int(input())
-print(a)
+n=int(input())
+print(n)
