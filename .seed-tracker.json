@@ -209,8 +209,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.43-student-pass-or-fail-status",
       "lastSolvedAt": "2026-12-18T17:52:43.839Z"
+    },
+    "Q0.8": {
+      "questionId": "Q0.8",
+      "title": "Read and Print Message",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
+      "lastSolvedAt": "2026-12-19T00:47:34.696Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T00:37:37.970Z"
+  "lastSynced": "2026-12-19T00:47:34.696Z"
 }
