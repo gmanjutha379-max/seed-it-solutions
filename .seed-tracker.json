@@ -155,21 +155,16 @@
     "Q0.11": {
       "questionId": "Q0.11",
       "title": "Sum of Two Integers",
-      "slug": "basic-level-0-datatypes-11",
+      "level": 1,
       "category": "Math",
       "difficulty": "Beginner",
-      "level": 1,
-      "qbCategory": "CCD",
-      "tags": [
-        ".c",
-        "programming"
-      ],
-      "isCourseProblem": false,
-      "folderPath": "Problems/Level-1/Math/Q0.11-sum-of-two-integers",
+      "language": "python",
       "languages": [
-        "python3"
+        "python3",
+        "python"
       ],
-      "lastSolvedAt": "2026-12-18T09:47:33.426Z"
+      "folderPath": "Problems/Level-1/Math/Q0.11-sum-of-two-integers",
+      "lastSolvedAt": "2026-12-19T01:06:56.802Z"
     },
     "Q0.29": {
       "questionId": "Q0.29",
@@ -225,5 +220,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T00:47:34.696Z"
+  "lastSynced": "2026-12-19T01:06:56.802Z"
 }
