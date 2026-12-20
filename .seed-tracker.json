@@ -1,6 +1,5 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-20T14:42:25.002Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -290,7 +289,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n",
       "lastSolvedAt": "2026-12-19T15:25:16.970Z"
+    },
+    "Q0.19": {
+      "questionId": "Q0.19",
+      "title": "Print Single Percent Sign",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
+      "lastSolvedAt": "2026-12-20T14:51:20.929Z"
     }
   },
-  "projects": []
+  "projects": [],
+  "lastSynced": "2026-12-20T14:51:20.929Z"
 }
